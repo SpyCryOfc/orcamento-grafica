@@ -1,0 +1,346 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --c0:white;
+    --c1:black;
+    --cTextoBase: rgb(90, 90, 90);
+    --cCinzaClaro: gray;
+
+    --fMont: "Montserrat", serif;
+    --fJulius: "Julius Sans One", serif;
+    --fRoboto: "Roboto", serif;
+}
+
+body {
+    font-family: var(--fMont);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    width: 280px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 24px;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+}
+
+.header h1 div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    background-color: yellow;
+    padding: 0 8px 0 8px;
+    margin: 0 5px 0 5px;
+}
+
+.header h1 div b {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.header h1 p {
+    font-weight: 900;
+    font-size: larger;
+}
+
+#yellow-row {
+    width: 100%;
+    height: 40px;
+}
+/*end header*/
+
+/*client-data*/
+.client-data, .order-data, .payment-info, .observations {
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Estilos para a tabela de dados do cliente */
+.client-data-title {
+    width: 100%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    background-color: black;
+}
+
+.client-data .client-data-title h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0 10px 0 10px;
+}
+
+.form-group {
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--cCinzaClaro);
+}
+
+.data-form label {
+    color: var(--cTextoBase);
+    font-size: small;
+    font-weight: bold;
+    
+    margin: 0 0 0 10px;
+    padding: 0;
+}    
+
+.data-form input {
+    border: 0;
+    padding: 5px 0 5px 0;
+    margin: 0;
+    color: var(--cTextoBase);
+}
+
+.double-form-group {
+    display: flex;
+    width: 100%;
+}
+
+/*Micro Ajustes start*/
+.responsavel {
+    width: 60%;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--cCinzaClaro);
+    border-top: 0;
+    border-bottom: 0;
+    border-right: 0;
+}
+
+.whatsapp {
+    width: 40%;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--cCinzaClaro);
+    border-top: 0;
+    border-bottom: 0;
+}
+
+
+.endereco {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var( --cCinzaClaro);
+    border-right: 0;
+    border-bottom: 0;
+}
+.endereco input {
+    width: 50%;
+}
+.order-number {
+    width: 11%;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--cCinzaClaro);
+    border-right: 0;
+    border-bottom: 0;
+}
+.order-number input {
+    width: 10%;
+}
+.orcamento-data {
+    width: 41%;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--cCinzaClaro);
+    border-bottom: 0;
+}
+.orcamento-data input {
+    width: 40%;
+}
+
+.bairro {
+    width: 60%;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--cCinzaClaro);
+    border-right: 0;
+}
+.atendente {
+    width: 40%;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--cCinzaClaro);
+}
+/*Micro ajustes End*/
+/* Estilos para a tabela de dados do cliente END*/
+
+/* Estilos para a tabela de dados do pedido START */
+.order-data-title {
+    width: 100%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    background-color: black;
+}
+
+.order-data-title h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0 10px 0 10px;
+}
+
+.order-data .subtitles {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+    font-weight: bolder;
+    color: var(--cTextoBase);
+}
+/*Micro Ajustes do .subtitles START*/
+.quant {
+    margin: 0;
+    padding: 2px 0 2px 0;
+    height: 100%;
+    border: 1px solid var(--cCinzaClaro);
+}
+.produto {
+    margin: 0;
+    padding: 2px 0 2px 0;
+    height: 100%;
+    border: 1px solid var(--cCinzaClaro);
+}
+.total-title {
+    margin: 0;
+    padding: 2px 0 2px 0;
+    height: 100%;
+    border: 1px solid var(--cCinzaClaro);
+}
+
+
+.order-form {
+    display: flex;
+    color: var(--cTextoBase);
+}
+#quant {
+    margin: 0;
+    padding: 2px 0 2px 0;
+    height: 100%;
+    border: 1px solid var(--cCinzaClaro);
+    color: var(--cTextoBase);
+    text-align: center;
+}
+#produto {
+    margin: 0;
+    padding: 2px 2px 2px 0px;
+    text-indent: 4px;
+    height: 100%;
+    border: 1px solid var(--cCinzaClaro);
+    color: var(--cTextoBase);
+}
+.order-form label {
+    margin: 0;
+    padding: 2px 0 2px 0;
+    text-indent: 4px;
+    height: 15px;
+    border: 1px solid var(--cCinzaClaro);
+    color: var(--cTextoBase);
+}
+
+.total {
+    margin: 0px auto;
+    padding: 18px 0 18px 0;
+    text-align: center;
+    font-weight: bold;
+
+    width: 100%;
+    background-color: yellow;
+}
+/*Micro Ajustes do .subtitles END*/
+
+/* Estilos para a tabela de informações de pagamento START */
+
+.payment-form-group {
+    width: 50%;
+    margin: 0;
+    padding: 8px 0 8px 0px;
+    text-indent: 4px;
+    border: 1px solid var(--cCinzaClaro);
+    color: var(--cTextoBase);
+    
+}
+.payment-form-group label {
+    color: var(--cTextoBase);
+}
+.payment-form-group input {
+    border: 0;
+    color: var(--cTextoBase);
+}
+
+.payment-note {
+    padding: 4px;
+    background-color: black;
+    color: white;
+
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.observations h2 {
+    color: var(--cTextoBase);
+
+    font-size: medium;
+}
+
+.observations h2 b {
+    padding: 10px;
+    color: red;
+}
+
+.observations h2 b input {
+    border: 0;
+}
+
+@media (max-width: 600px) {
+    .data-table td:first-child, .payment-table td:first-child {
+        width: 40%;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header h1 {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}

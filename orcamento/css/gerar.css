@@ -1,0 +1,190 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --c0:white;
+    --c1:black;
+    --backGround: rgb(33, 37, 41);
+    --cTextoBase: rgb(90, 90, 90);
+    --cCinzaClaro: gray;
+
+    --fMont: "Montserrat", serif;
+    --fJulius: "Julius Sans One", serif;
+    --fRoboto: "Roboto", serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: var(--fMont);
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+header {
+    background-color: var(--backGround);
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin-left: 20px;
+}
+.nav {
+    margin-right: 20px;
+}
+.nav a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+.nav a:hover {
+    transition: 0.2s;
+    color: var(--cTextoBase);
+}
+
+/*MAIN*/
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.form-group {
+    width: 330px;
+    margin: 6px;
+    margin-left: 0;
+    margin-top: 0;
+    padding: 4px;
+    border: 1px solid var(--cCinzaClaro);
+}
+
+.data-form {
+    margin-top: 30px;
+}
+
+.data-form label {
+    color: var(--cTextoBase);
+    font-size: medium;
+    font-weight: bold;
+    
+    margin: 0 0 0 10px;
+    padding: 0;
+}    
+
+.data-form input {
+    border: 0px;
+    width: 60%;
+    padding: 5px 0 5px 0;
+    margin: 0;
+    color: var(--cTextoBase);
+}
+.data-form input:hover {
+    cursor: grab;
+}
+.data-form input::placeholder {
+    padding-left: 5px;
+}
+
+.double-form-group {
+    display: flex;
+    width: 100%;
+}
+
+/**/
+
+.data-form-product {
+    margin: 40px;
+    margin-left: 0;
+}
+
+.produto-title {
+    display: flex;
+    justify-content: start;
+}
+
+.produto-title legend {
+    width: fit-content;
+}
+
+#addButton {
+    padding: 0 6px 0 6px;
+    margin: 0 0px 0 15px;
+
+    border: 1px solid black;
+    border-radius: 12px;
+
+    background-color: white;
+}
+
+#addButton:hover {
+    background-color: var(--cCinzaClaro);
+    color: white;
+    transition: 0.2s;
+}
+
+.produto-content {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.produtos, .precos, .quantidades {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    margin-left: 0;
+    width: 300px;
+}
+.produto-content label {
+    color: var(--cTextoBase);
+    font-weight: bold;
+    font-size: medium;
+
+    margin: 0;
+}
+
+.produto-content input {
+    padding: 6px 10px 6px 10px;
+    width: 300px;
+    border: 1px solid black;
+}
+
+.obs {
+    width: 100%;
+}
+
+
+
+
+.data-title {
+    width: 94%;
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 40px
+}
+
+.data-title input {
+    width: 200px;
+    border-radius: 12px;
+    border: 1px solid white;
+}
+
+.data-title input:hover {
+    background-color: var(--cTextoBase);
+    border: 1px solid black;
+    transition: 0.2s;
+    color: white;
+}
